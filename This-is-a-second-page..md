@@ -1,3 +1,3 @@
 Yep.  Another page.
 
-[Home](/home)
+[Home](home)
