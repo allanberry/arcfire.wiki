@@ -7,7 +7,7 @@ I'd like to determine a multi-generational narrative arc, one over-arching curve
 
 In essence, this is a compound "tale", in the Propp sense, with movements building to a larger gestalt.
 
-For this to make sense, check out the (Setting)[setting] document.
+For this to make sense, check out the [Setting](Setting) document.
 
 Beginning: some sort of awakening from a primeval torpor: a need discovered.  Which?  Possibilities:
 * Desire to rediscover the lost modern civilization
