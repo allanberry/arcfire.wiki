@@ -27,10 +27,10 @@ This is just a brainstorm on a possible Django class structure.  This will chang
             * entropy
             * purpose(s)
             * subject(s)
-            * type(s)
+            * kind(s)
             * time(s)
             * location(s)
-            * characteristic(s)
+            * attribute(s)
             * image(s)
             * plan(s)
             * relation(s), (ranked)
@@ -38,10 +38,12 @@ This is just a brainstorm on a possible Django class structure.  This will chang
                 * is type of
                 * is part of
                 * is child of
-                • is attracted to
+                * is attracted to
                 * is controlled by
+                * is subject of
     * time (domain)
         * period (span)
+          * duration
         * moment (item)
             • timestamp
             • relation
@@ -59,7 +61,7 @@ This is just a brainstorm on a possible Django class structure.  This will chang
             * width
             * length
             * weight
-            • direction
+            * direction
             * velocity
             * acceleration
             * relation(s)
