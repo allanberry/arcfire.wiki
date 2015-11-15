@@ -30,6 +30,7 @@ Character Types
 A quick hit of Wikipedia brought me a set of "Greek" character types, which might actually be useful (I've expanded and edited them).  Essentially archetypes.  I might create a character generator based upon these types.
 
 My rules:
+
 1. Each must be androgynous
 2. Overlap other types as little as possible: distinct
 3. Not already pigeonholed
