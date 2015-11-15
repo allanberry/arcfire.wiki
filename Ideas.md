@@ -5,10 +5,20 @@ Sort Me
   * what would it matter?
   * for weather maps?
 
-Character interface
+
+Characters / Character Interface
 ---
 * 2nd person POV
   * He did this, he did that
+* Character network graph
+  * Characters as connections, and not nodes?
+  * Noted in text itself
+  * Noted in text conversation
+  * Tolkien character graph?
+  * Encounters as nodes?
+    * shows how much action happens
+
+
 
 Dieties
 ---
@@ -94,6 +104,39 @@ Purpose
     * Gizmo: an object representing peace of mind.
     * Jeff: the foil making Jane's quest more difficult, and therefore more heroic.
 
+Plot
+---
+* Les Miserables
+  * Part I: lots of characters
+    * stage set
+  * Part II: narrow in on Jean Valjean
+    * smaller character development
+  * Part III: opens up
+    * conflict, especially book 8
+  * Part IV:
+    * Largest number of encounters, but fewer characters than part I
+  * Part V:
+* Analysis of Once Upon a Time in the Midwest
+* Vladimir Propp
+
+
 Calendar
 ---
 * decimal calendar?
+
+
+DB Structure
+---
+* syntax vs semantics: how to model semantics in a DB?
+  * directionality of action?
+* Comparisons between datasets require context: locative or temporal.  Otherwise, datavis tools tend to wick away sense or understanding.
+
+
+Narrative Structure/visualization (synonymous)
+---
+* Start with the graph first, and write the story around it?
+  * Not a posteriori, but a priori
+  * Not description, but prescription
+* 4d graph: recenter the graph along different axes
+  * characters pop in and out
+  * main character
