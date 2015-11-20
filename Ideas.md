@@ -141,3 +141,5 @@ Narrative Structure/visualization (synonymous)
 * 4d graph: recenter the graph along different axes
   * characters pop in and out
   * main character
+  * [Network graphs for character relations](https://www.google.com/search?safe=off&es_sm=119&biw=1047&bih=669&tbm=isch&sa=1&q=network+graph&oq=network+graph)
+  * Or [chord graphs?](https://www.google.com/search?q=chord+graph&num=100&safe=off&es_sm=119&source=lnms&tbm=isch&)  [Here's how the guy doing the Mormons did it](http://ford.cs.virginia.edu/nauvoo/).
