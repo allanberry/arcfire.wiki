@@ -19,10 +19,10 @@ Characters / Character Interface
     * shows how much action happens
 
 
-
 Dieties
 ---
 * Inherit equal to person, but without mass/height/etc.?
+
 
 Tunnels
 ---
@@ -61,7 +61,6 @@ Events/Scenes
     * System: OK, done. Merge complete.
 
 
-
 Emotional Distance
 ---
 * modeled as plot lines?
@@ -95,6 +94,7 @@ Standards, units
     * 'kg' becomes 'lump'
   * Aim for the universal.
 
+
 Purpose
 ---
 * Recreate this
@@ -103,6 +103,7 @@ Purpose
     * Jane: exists to search for the Gizmo.
     * Gizmo: an object representing peace of mind.
     * Jeff: the foil making Jane's quest more difficult, and therefore more heroic.
+
 
 Plot
 ---
