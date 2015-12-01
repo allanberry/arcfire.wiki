@@ -1,3 +1,15 @@
+### Aesthetics
+
+* Grammar of ornament
+* Hand sketched
+* Figures in space
+* Kaleidoscope
+* Blazon
+* Icons, but of unusual sort:
+ * Blazon
+ * Of past ages
+ 
+
 ### Typography
 
 Typography should be in regular and condensed versions.
